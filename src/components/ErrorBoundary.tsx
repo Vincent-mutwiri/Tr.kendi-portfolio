@@ -30,7 +30,7 @@ export class ErrorBoundary extends Component<Props, State> {
             <h1 className="text-2xl font-bold mb-4">Something went wrong</h1>
             <button
               onClick={() => window.location.reload()}
-              className="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700"
+              className="px-4 py-2 btn btn-ink"
             >
               Reload Page
             </button>
